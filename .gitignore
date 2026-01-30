@@ -1,0 +1,70 @@
+# --- Python ---
+# Virtual environments
+.venv/
+venv/
+env/
+bin/
+lib/
+
+# Distribution / Packaging
+dist/
+build/
+downloads/
+eggs/
+.installed.cfg
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+*.egg
+
+# Byte-compile / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest / Coverage
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- TypeScript / Node.js ---
+# Dependencies
+node_modules/
+
+# Compilation output (Do not commit generated JS files)
+# This ignores the folders where TS usually compiles to
+dist/
+out/
+build/
+# This ignores all .js and .js.map files if you are writing only in .ts
+# Uncomment the following lines if you want to be strict:
+# *.js
+# *.js.map
+*.tsbuildinfo
+
+# Logs and Coverage
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+coverage/
+
+# --- IDE - Visual Studio Code ---
+.vscode/
+.history/
+*.code-workspace
+
+# --- Operating System ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Environment Variables / Secrets ---
+# Never commit sensitive files!
+.env
+.env.*
+!.env.example
